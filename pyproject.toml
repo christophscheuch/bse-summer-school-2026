@@ -6,6 +6,7 @@ dependencies = [
     "curl-cffi>=0.15.0",
     "plotnine>=0.15.7",
     "polars>=1.42.1",
+    "pyfixest>=0.60.0",
     "scikit-learn>=1.9.0",
     "tidyfinance>=0.3.0",
 ]
