@@ -1,0 +1,14 @@
+[project]
+name = "bse-summer-school-2026"
+version = "0.1.0"
+requires-python = ">= 3.13.1"
+dependencies = [
+    "curl-cffi>=0.15.0",
+    "plotnine>=0.15.7",
+    "polars>=1.42.1",
+    "scikit-learn>=1.9.0",
+    "tidyfinance>=0.3.0",
+]
+
+[tool.uv.sources]
+tidyfinance = { git = "https://github.com/tidy-finance/py-tidyfinance" }

@@ -1,0 +1,14 @@
+*.pyc
+*.pyo
+__pycache__/
+data/analysis/ag_monthly.parquet
+data/analysis/factor_library_monthly.parquet
+data/analysis/factors_ff5_monthly.parquet
+data/analysis/industry_portfolios_monthly.parquet
+data/analysis/osap_monthly.parquet
+data/analysis/returns_daily.parquet
+data/analysis/returns_monthly.parquet
+data/raw/factors_ff5_monthly.csv
+data/raw/industry_portfolios_monthly.parquet
+data/raw/osap_monthly.parquet
+data/raw/prices_daily.parquet
